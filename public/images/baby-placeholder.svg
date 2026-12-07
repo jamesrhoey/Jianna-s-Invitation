@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#FFFAF5" />
+      <stop offset="65%" stop-color="#FBEFF1" />
+      <stop offset="100%" stop-color="#F4DDE2" />
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="40%" r="36%">
+      <stop offset="0%" stop-color="#D6B477" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#F4DDE2" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FFFAF5" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7CE9B" />
+      <stop offset="50%" stop-color="#D6B477" />
+      <stop offset="100%" stop-color="#B08A48" />
+    </linearGradient>
+    <linearGradient id="rosePetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DFE4" />
+      <stop offset="65%" stop-color="#D799A6" />
+      <stop offset="100%" stop-color="#C98291" />
+    </linearGradient>
+    <linearGradient id="dressGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#FFFAF5" />
+      <stop offset="100%" stop-color="#F4DDE2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft background -->
+  <rect width="400" height="480" fill="url(#bgGlow)" />
+  <circle cx="200" cy="195" r="145" fill="url(#halo)" />
+
+  <!-- Subtle botanical wreath framing -->
+  <g opacity="0.62">
+    <path d="M98 310 C70 250, 74 165, 118 112" stroke="#9AA58E" stroke-width="1.6" stroke-linecap="round" fill="none" />
+    <path d="M302 310 C330 250, 326 165, 282 112" stroke="#9AA58E" stroke-width="1.6" stroke-linecap="round" fill="none" />
+    <ellipse cx="86" cy="240" rx="14" ry="7" transform="rotate(-32 86 240)" fill="#B8C2AA" opacity="0.7" />
+    <ellipse cx="88" cy="192" rx="13" ry="6.5" transform="rotate(-18 88 192)" fill="#A9B59B" opacity="0.7" />
+    <ellipse cx="105" cy="148" rx="12" ry="6" transform="rotate(14 105 148)" fill="#C2CCB4" opacity="0.7" />
+    <ellipse cx="314" cy="240" rx="14" ry="7" transform="rotate(32 314 240)" fill="#B8C2AA" opacity="0.7" />
+    <ellipse cx="312" cy="192" rx="13" ry="6.5" transform="rotate(18 312 192)" fill="#A9B59B" opacity="0.7" />
+    <ellipse cx="295" cy="148" rx="12" ry="6" transform="rotate(-14 295 148)" fill="#C2CCB4" opacity="0.7" />
+  </g>
+
+  <!-- Delicate gold halo ring -->
+  <circle cx="200" cy="176" r="64" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="3 4" opacity="0.7" />
+
+  <!-- Soft heirloom christening gown & sleeping cherub silhouette -->
+  <g transform="translate(0, 14)">
+    <!-- Gown flowing skirt -->
+    <path d="M148 238 C134 282, 118 332, 114 366 C148 378, 252 378, 286 366 C282 332, 266 282, 252 238 Z"
+      fill="url(#dressGrad)" stroke="#E6CFD4" stroke-width="1.2" />
+    <!-- Gown lace pleats -->
+    <path d="M168 248 C160 290, 152 336, 148 370" stroke="#EAD7DC" stroke-width="1" opacity="0.75" />
+    <path d="M200 248 L200 374" stroke="#EAD7DC" stroke-width="1" opacity="0.75" />
+    <path d="M232 248 C240 290, 248 336, 252 370" stroke="#EAD7DC" stroke-width="1" opacity="0.75" />
+    <!-- Sash ribbon -->
+    <path d="M150 240 Q200 256 250 240 Q248 252 200 264 Q152 252 150 240 Z" fill="#F4DDE2" stroke="#C98291" stroke-width="0.7" opacity="0.9" />
+    <!-- Gentle infant shoulders & swaddle arms -->
+    <ellipse cx="200" cy="218" rx="46" ry="26" fill="#FFFAF5" stroke="#EAD5DA" stroke-width="1.1" />
+    <!-- Baby head & soft bonnet -->
+    <circle cx="200" cy="158" r="34" fill="#F9E8E4" stroke="#E5C5CC" stroke-width="1.1" />
+    <path d="M166 156 C166 132, 234 132, 234 156 C234 140, 218 126, 200 126 C182 126, 166 140, 166 156 Z" fill="#FFFAF5" stroke="#E8D2D7" stroke-width="1" />
+    <!-- Tiny closed eyes & peaceful smile -->
+    <path d="M184 160 Q189 164 194 160" stroke="#804B59" stroke-width="1.3" stroke-linecap="round" opacity="0.55" />
+    <path d="M206 160 Q211 164 216 160" stroke="#804B59" stroke-width="1.3" stroke-linecap="round" opacity="0.55" />
+    <path d="M196 171 Q200 174 204 171" stroke="#C98291" stroke-width="1.2" stroke-linecap="round" opacity="0.7" />
+    <!-- Rosy cheeks -->
+    <ellipse cx="181" cy="166" rx="5.5" ry="3.2" fill="#E8A9B6" opacity="0.4" />
+    <ellipse cx="219" cy="166" rx="5.5" ry="3.2" fill="#E8A9B6" opacity="0.4" />
+    <!-- Tiny gold cross pendant -->
+    <path d="M200 202 v13 M195 207 h10" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+
+  <!-- Soft rosebud cluster at bottom -->
+  <g transform="translate(200, 396)">
+    <ellipse cx="-24" cy="4" rx="14" ry="8" transform="rotate(-18 -24 4)" fill="#B8C2AA" opacity="0.72" />
+    <ellipse cx="24" cy="4" rx="14" ry="8" transform="rotate(18 24 4)" fill="#B8C2AA" opacity="0.72" />
+    <circle cx="-13" cy="2" r="10" fill="url(#rosePetal)" opacity="0.88" />
+    <circle cx="13" cy="2" r="10" fill="url(#rosePetal)" opacity="0.88" />
+    <circle cx="0" cy="-2" r="13" fill="#E4A9B6" />
+    <path d="M-6 -3 C-2 -9, 6 -8, 6 -2 C6 3, -1 5, -5 2" stroke="#804B59" stroke-width="1" stroke-linecap="round" opacity="0.55" fill="none" />
+  </g>
+
+  <!-- Subtle caption hint for photo swap -->
+  <text x="200" y="446" text-anchor="middle" fill="#804B59" opacity="0.58" font-family="Georgia, serif" font-size="11" letter-spacing="2.2">
+    BABY PHOTO PLACEHOLDER
+  </text>
+</svg>

@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+    font-family: 'Poppins', system-ui, sans-serif;
+    color: #804B59;
+    background-color: #FBEFF1;
+  }
+}
+
+/* Soft watercolor paper background texture */
+.watercolor-canvas {
+  background-color: #FBEFF1;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(201, 130, 145, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 88% 18%, rgba(244, 221, 226, 0.72) 0%, transparent 48%),
+    radial-gradient(circle at 84% 86%, rgba(201, 130, 145, 0.20) 0%, transparent 46%),
+    radial-gradient(circle at 16% 84%, rgba(214, 180, 119, 0.14) 0%, transparent 42%),
+    radial-gradient(ellipse at 50% 48%, rgba(255, 250, 245, 0.85) 0%, rgba(244, 221, 226, 0.45) 68%, rgba(251, 239, 241, 0.9) 100%);
+}
+
+/* Subtle fine cold-press cotton paper grain overlay */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+}
+
+/* Ivory stationery paper texture */
+.ivory-stationery {
+  background-color: #FFFAF5;
+  background-image:
+    radial-gradient(circle at 8% 6%, rgba(244, 221, 226, 0.42) 0%, transparent 38%),
+    radial-gradient(circle at 92% 94%, rgba(244, 221, 226, 0.38) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(255, 250, 245, 0.96) 0%, rgba(251, 239, 241, 0.35) 100%);
+}
+
+/* Watercolor envelope pink paper texture */
+.envelope-paper {
+  background-color: #F4DDE2;
+  background-image:
+    radial-gradient(circle at 20% 25%, rgba(255, 250, 245, 0.65) 0%, transparent 55%),
+    radial-gradient(circle at 80% 75%, rgba(201, 130, 145, 0.28) 0%, transparent 55%),
+    linear-gradient(145deg, #F8E8EC 0%, #F4DDE2 48%, #EAC5CE 100%);
+}
+
+/* Champagne gold metallic gradient text */
+.gold-foil-text {
+  background: linear-gradient(135deg, #B8914E 0%, #E7CE9B 42%, #C9A35E 72%, #9F7B3B 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 3D Envelope perspective utilities */
+.perspective-1400 {
+  perspective: 1400px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Subtle floating petal animation */
+@keyframes floatPetal {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotate(0deg) scale(0.92);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.65;
+  }
+  50% {
+    transform: translate3d(18px, 42vh, 0) rotate(135deg) scale(1);
+    opacity: 0.55;
+  }
+  85% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(-14px, 95vh, 0) rotate(280deg) scale(0.88);
+    opacity: 0;
+  }
+}
+
+.petal-float {
+  animation: floatPetal var(--petal-duration, 16s) linear infinite;
+  animation-delay: var(--petal-delay, 0s);
+  will-change: transform, opacity;
+}
+
+/* Gentle breathing ambient glow */
+@keyframes ambientPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.04);
+  }
+}
+
+.ambient-glow {
+  animation: ambientPulse 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .petal-float,
+  .ambient-glow {
+    animation: none !important;
+  }
+}
