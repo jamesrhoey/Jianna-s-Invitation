@@ -16,6 +16,7 @@ export default function BabyProfile({
   babyFullName,
   babyPhoto,
   babyPhotoAlt,
+  babyPhotoPosition = 'center',
   invitationMessage,
 }) {
   const [imgError, setImgError] = useState(false);
@@ -130,7 +131,8 @@ export default function BabyProfile({
                   src={babyPhoto}
                   alt={babyPhotoAlt}
                   onError={() => setImgError(true)}
-                  className="w-full h-full object-cover object-center"
+                  style={{ objectPosition: babyPhotoPosition }}
+                  className="w-full h-full object-cover"
                 />
               ) : (
                 <img

@@ -7,7 +7,11 @@ function getGoogleMapsHref(location) {
   if (location.mapUrl && location.mapUrl.trim()) {
     return location.mapUrl.trim();
   }
-  const rawQuery = `${location.venueName} ${location.address}`
+  const isPlaceholder = (val) => /^\[.*\]$/.test((val || '').trim());
+  const parts = [location.venueName, location.address]
+    .filter((v) => v && !isPlaceholder(v))
+    .map((v) => v.trim());
+  const rawQuery = (parts.length > 0 ? parts.join(' ') : location.venueName || '')
     .replace(/[\[\]]/g, '')
     .trim();
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(rawQuery)}`;

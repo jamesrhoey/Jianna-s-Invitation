@@ -2,9 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import BabyProfile from './BabyProfile';
 import EventDetails from './EventDetails';
-import EventTimeline from './EventTimeline';
 import ParentsSection from './ParentsSection';
-import GodparentsSection from './GodparentsSection';
 import LocationSection from './LocationSection';
 import ClosingSection from './ClosingSection';
 import {
@@ -73,6 +71,7 @@ export default function InvitationCard({ data }) {
             babyFullName={data.babyFullName}
             babyPhoto={data.babyPhoto}
             babyPhotoAlt={data.babyPhotoAlt}
+            babyPhotoPosition={data.babyPhotoPosition}
             invitationMessage={data.invitationMessage}
           />
 
@@ -80,13 +79,11 @@ export default function InvitationCard({ data }) {
           <EventDetails details={data.eventDetails} />
 
           {/* Section 4: Event Schedule */}
-          <EventTimeline schedule={data.schedule} />
 
           {/* Section 5: Parents */}
           <ParentsSection title={data.parentsTitle} parents={data.parents} />
 
           {/* Section 6: Godparents */}
-          <GodparentsSection title={data.godparentsTitle} godparents={data.godparents} />
 
           {/* Section 7: Location Cards */}
           <LocationSection locations={data.locations} />

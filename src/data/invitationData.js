@@ -1,3 +1,5 @@
+import babyPortrait from './image1.jpeg';
+
 /**
  * ============================================================================
  * CHRISTENING INVITATION CONFIGURATION
@@ -13,10 +15,11 @@ export const invitationData = {
   // Section 1: Baby Profile & Introduction
   introLead: "With grateful hearts and God's\nendless blessings,",
   introHeading: 'WE INVITE YOU TO CELEBRATE\nTHE CHRISTENING OF',
-  babyFullName: "[Baby's Full Name]",
-  // Replace with your baby's photo path in /public/images/ (e.g., '/images/baby-photo.jpg')
-  babyPhoto: '/images/baby-placeholder.svg',
-  babyPhotoAlt: 'Baby portrait in christening frame',
+  babyFullName: 'Jianna Louise',
+  // Imported from src/data/image1.jpeg (or use a path in /public/images/)
+  babyPhoto: babyPortrait,
+  babyPhotoAlt: 'Jianna Louise portrait in christening frame',
+  babyPhotoPosition: '56% 65%',
 
   // Section 2: Invitation Message
   invitationMessage:
@@ -24,55 +27,19 @@ export const invitationData = {
 
   // Section 3: Event Details
   eventDetails: {
-    date: '[Christening Date]',
-    time: '[Christening Time]',
-    churchName: '[Church Name]',
-    churchAddress: '[Church Address]',
-    receptionVenue: '[Reception Venue]',
-    receptionAddress: '[Reception Address]',
+    date: 'December 20, 2026',
+    time: '8:00 AM',
+    churchName: 'Parokya ng Mahal na Poon ng Banal na Krus',
+    churchAddress: 'Matingain I, Lemery, Batangas',
+    receptionVenue: 'Dayapan Ibaba,',
+    receptionAddress: 'Dayapan Ibaba, Lemery, Batangas',
   },
-
-  // Section 4: Event Schedule (add, remove, or edit items freely)
-  schedule: [
-    {
-      time: '[Time]',
-      title: 'Holy Baptism',
-      subtitle: '[Arrival & Sacrament Ceremony]',
-    },
-    {
-      time: '[Time]',
-      title: 'Family Photos',
-      subtitle: '[Portraits with Family & Godparents]',
-    },
-    {
-      time: '[Time]',
-      title: 'Reception and Lunch',
-      subtitle: '[Celebration Meal & Fellowship]',
-    },
-  ],
 
   // Section 5: Parents
   parentsTitle: 'With Love From',
   parents: {
-    fatherName: "[Father's Name]",
-    motherName: "[Mother's Name]",
-  },
-
-  // Section 6: Godparents
-  godparentsTitle: 'Our Beloved Godparents',
-  godparents: {
-    ninongs: [
-      '[Ninong 1]',
-      '[Ninong 2]',
-      '[Ninong 3]',
-      '[Ninong 4]',
-    ],
-    ninangs: [
-      '[Ninang 1]',
-      '[Ninang 2]',
-      '[Ninang 3]',
-      '[Ninang 4]',
-    ],
+    fatherName: "John Loyd",
+    motherName: "Jerramae",
   },
 
   // Section 7: Locations & Google Maps Directions
@@ -81,15 +48,15 @@ export const invitationData = {
   locations: {
     church: {
       label: 'Church Location',
-      venueName: '[Church Name]',
-      address: '[Church Address]',
+      venueName: 'Parokya ng Mahal na Poon ng Banal na Krus',
+      address: 'Matingain I, Lemery, Batangas',
       mapUrl: '',
     },
     reception: {
       label: 'Reception Location',
-      venueName: '[Reception Venue]',
-      address: '[Reception Address]',
-      mapUrl: '',
+      venueName: 'Dayapan Ibaba',
+      address: 'Dayapan Ibaba, Lemery, Batangas',
+      mapUrl: 'https://maps.app.goo.gl/pwefkqLFdvf3XL9bA',
     },
   },
 
@@ -97,11 +64,11 @@ export const invitationData = {
   closingMessage:
     'Your presence and prayers will make\nthis special day even more meaningful.\n\nThank you for celebrating this beautiful\nblessing with our family.',
   closingSignOff: 'With Love,',
-  familyName: '[Family Name]',
+  familyName: 'Magsino Family',
 
   // Background Music (placed in /public/audio/)
   music: {
-    src: '/audio/christening-piano.wav',
+    src: '/audio/bg.mp3',
     title: 'Soft Instrumental Piano',
   },
 };
