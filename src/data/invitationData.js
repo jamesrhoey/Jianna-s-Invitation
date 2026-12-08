@@ -31,7 +31,7 @@ export const invitationData = {
     time: '8:00 AM',
     churchName: 'Parokya ng Mahal na Poon ng Banal na Krus',
     churchAddress: 'Matingain I, Lemery, Batangas',
-    receptionVenue: 'Dayapan Ibaba,',
+    receptionVenue: 'Dayapan Ibaba, Magsino`s Residence',
     receptionAddress: 'Dayapan Ibaba, Lemery, Batangas',
   },
 
